@@ -1,4 +1,4 @@
-averageGrade = 98;
+let averageGrade = 98;
 if (averageGrade < 0 || averageGrade > 100) {
     console.log('Введіть коректне значення оцінки');
 } else if (averageGrade < 60) {
