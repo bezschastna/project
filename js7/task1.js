@@ -1,4 +1,4 @@
-function handleNum(number, onEvenCb, onOddCb){
+function handleNum(number, onEvenCb, onOddCb) {
     if (number % 2 === 0) {
         return onEvenCb()
     } else {
@@ -6,9 +6,10 @@ function handleNum(number, onEvenCb, onOddCb){
     }
 }
 function handleEven() {
-console.log('number is even')
+    console.log('number is even')
 }
-function handleOdd(){
-console.log('number is odd')}
-handleNum (8, handleEven, handleOdd)
-handleNum (7, handleEven, handleOdd)
+function handleOdd() {
+    console.log('number is odd')
+}
+handleNum(8, handleEven, handleOdd)
+handleNum(7, handleEven, handleOdd)
