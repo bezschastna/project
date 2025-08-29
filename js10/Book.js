@@ -1,8 +1,8 @@
 export class Book {
-    constructor(name, author, year){
-    this.name = name;
-    this.author = author;
-    this.year = year;
+    constructor(name, author, year) {
+        this.name = name;
+        this.author = author;
+        this.year = year;
     }
 
     get name() {
@@ -24,10 +24,10 @@ export class Book {
         if (typeof value !== 'string' || value.trim().length === 0) {
             console.log('Enter correct name of author')
             this._author = 'No author'
-        } else {this._author = value}
+        } else { this._author = value }
     }
 
-    get year () {
+    get year() {
         return this._year
     }
 
@@ -35,11 +35,21 @@ export class Book {
         if (!Number.isInteger(value) || value <= 0) {
             console.log('Enter correct year')
             this._year = 'No year'
-        } else {this._year = value}
+        } else { this._year = value }
     }
 
-    printInfo () {
-        console.log (`${this.name}, ${this.author}, ${this.year}`)
+    printInfo() {
+        console.log(`${this.name}, ${this.author}, ${this.year}`)
     }
+
+    static showOldestBook(array) {
+        let oldest = array[0]
+        for (let i = 1; i < array.length; i++) {
+            if (oldest.year > array[i].year) {
+                oldest = array[i];
+            }
+        }
+        return oldest
+    }
+
 }
-
