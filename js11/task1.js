@@ -8,7 +8,7 @@ writeText1('Hello', 3000)
 
 
 
-// another approach
+// other approaches
 
 
 
@@ -16,3 +16,12 @@ function writeText (text) {
     console.log(`${text}`)
 }
 setTimeout (writeText, 3000, 'Hello')
+
+
+
+function writeText1 (text) {
+    setTimeout (function () {
+        console.log(`${text}`)
+    }, 3000)
+}
+writeText1('Hello')
